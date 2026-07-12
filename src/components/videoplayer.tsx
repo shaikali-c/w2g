@@ -143,9 +143,8 @@ function VideoPlayer({
   return (
     <div className="relative aspect-video w-full overflow-hidden rounded-md border border-neutral-800 bg-black">
       {loading && (
-        <div className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-4 bg-black/80">
+        <div className="absolute inset-0 -top-4 z-10 flex flex-col items-center justify-center gap-4 bg-black/90">
           <Loader2 className="h-12 w-12 animate-spin text-white" />
-          <span className="text-sm text-neutral-400">Loading video...</span>
         </div>
       )}
 
