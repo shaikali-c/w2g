@@ -132,7 +132,7 @@
 @keyframes messageFadeIn {
   from {
     opacity: 0;
-    transform: translateY(00px) translateX(-5px);
+    transform: translateY(10px) translateX(-5px);
   }
 
   to {
@@ -144,7 +144,7 @@
 @keyframes messageFadeInLeft {
   from {
     opacity: 0;
-    transform: translateY(0px) translateX(-10px);
+    transform: translateY(10px) translateX(-10px);
   }
 
   to {
@@ -159,4 +159,19 @@
 
 .messageLeft {
   animation: messageFadeInLeft 300ms ease-in-out forwards;
+}
+
+/* Hide scrollbar for Chrome, Edge, Safari */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for Firefox */
+.hide-scrollbar {
+  scrollbar-width: none;
+}
+
+/* Hide scrollbar for IE/old Edge */
+.hide-scrollbar {
+  -ms-overflow-style: none;
 }

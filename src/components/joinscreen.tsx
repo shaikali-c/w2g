@@ -1,8 +1,22 @@
 // components/JoinScreen.jsx
 import React from "react"
 
-function JoinScreen({ nameInput, setNameInput, pic, setPic, onJoin }) {
-  const handleKeyDown = (e) => {
+interface JoinScreenProps {
+  nameInput: string
+  setNameInput: React.Dispatch<React.SetStateAction<string>>
+  pic: number
+  setPic: React.Dispatch<React.SetStateAction<number>>
+  onJoin: () => void
+}
+
+function JoinScreen({
+  nameInput,
+  setNameInput,
+  pic,
+  setPic,
+  onJoin,
+}: JoinScreenProps) {
+  const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "Enter") {
       onJoin()
     }

@@ -6,20 +6,10 @@ import { defineConfig } from "vite"
 // https://vite.dev/config/
 export default defineConfig({
   preview: {
-    allowedHosts: [
-      "fastest-stored-practice-ace.trycloudflare.com",
-      "*.trycloudflare.com",
-      "crown-writes-forestry-euro.trycloudflare.com",
-    ],
+    allowedHosts: true,
   },
   server: {
-    allowedHosts: [
-      "/",
-      "cargo-newly-explicitly-platforms.trycloudflare.com",
-      "*.trycloudflare.com",
-      "crown-writes-forestry-euro.trycloudflare.com",
-      "intl-front-marine-programmer.trycloudflare.com",
-    ],
+    allowedHosts: true,
   },
   plugins: [react(), tailwindcss()],
   resolve: {
